@@ -1,0 +1,1 @@
+{"features": ["step", "amount", "oldbalanceOrg", "newbalanceOrig", "oldbalanceDest", "newbalanceDest", "type_code", "log_amount", "deltaOrig", "deltaDest", "origZero", "destZero", "origBalRatio", "destBalRatio"]}
